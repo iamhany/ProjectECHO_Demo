@@ -1,0 +1,3 @@
+repository "ProjectECHO_Demo/ProjectECHO_Demo@7972371677272@cloud"
+  path "/"
+    smartbranch "/main"
